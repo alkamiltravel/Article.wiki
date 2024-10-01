@@ -22,13 +22,13 @@ By choosing the right [umrah packages from Birmingham UK](https://alkamiltravel.
 ## What to Expect from Your Umrah Experience
 Traveling for Umrah is not just about reaching a destination; it’s about the entire experience. Here’s what you can expect when you choose Al Kamil Travel for your pilgrimage:
 
-1### . Seamless Travel Experience
+1 . ### Seamless Travel Experience
 From the moment you book your package, we aim to provide a seamless experience. Our team will keep you informed at every step, ensuring you know what to expect when you arrive in Saudi Arabia.
 
-2.###  Comfort and Convenience
+2.  ### Comfort and Convenience
 With our selected accommodations, you will be close to the holy sites, allowing you to perform your rituals with ease. Comfortable transport services are also arranged, minimizing any stress during your travels.
 
-3. ### Community and Support
+3.  ### Community and Support
 Traveling with fellow pilgrims can enhance your spiritual experience. Our packages often include group travel options, allowing you to connect with others who share your faith and purpose.
 
 ### How to Book Your Umrah Package
