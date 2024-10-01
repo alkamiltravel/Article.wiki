@@ -8,7 +8,7 @@ When planning your Umrah, it’s essential to select a travel partner that under
 1. ### Comprehensive Packages
 Our umrah packages from Birmingham UK include everything you need for a successful pilgrimage. We provide round-trip flights, accommodation in reputable hotels, transportation within the holy cities of Mecca and Medina, and guided tours to ensure you don’t miss any significant sites.
 
-2.###  Customization Options
+2.### Customization Options
 Every traveler has unique needs and preferences. At Al Kamil Travel, we understand that. Our packages can be customized to accommodate solo travelers, families, or groups. Whether you’re looking for budget-friendly options or luxury experiences, we can create a package that fits your requirements.
 
 3. ### Expert Guidance
